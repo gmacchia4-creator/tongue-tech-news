@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tongue Tech News</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Tongue Tech News</h1>
+      <p>Le ultime novità dal mondo tech, semplici e veloci.</p>
+    </header>
+
+    <main>
+      <!-- Questo contenitore verrà riempito dinamicamente da JavaScript con le 10 notizie -->
+      <div id="news-container"></div>
+
+      <!-- Messaggio di caricamento (visibile solo mentre scarichiamo i dati) -->
+      <p id="loading-message" class="hidden">Caricamento notizie in corso...</p>
+
+      <!-- Pulsante per caricare le successive 10 notizie -->
+      <div class="actions">
+        <button id="load-more-btn">Load more</button>
+      </div>
+    </main>
+
+    <!-- Colleghiamo il file JavaScript principale come modulo ES6 (type="module") -->
+    <script type="module" src="./JS/main.js"></script>
+  </body>
+</html>
