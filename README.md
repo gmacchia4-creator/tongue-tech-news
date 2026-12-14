@@ -3,7 +3,7 @@
 Applicazione web sviluppata per **Tongue** con l'obiettivo di democratizzare e rendere immediata la diffusione delle ultime notizie dal mondo tech tramite le API ufficiali di **Hacker News**.
 
 ## 🔗 Demo Online
-👉 **[Prova l'applicazione online qui](INSERISCI_QUI_IL_LINK_NETLIFY)**
+👉 **[Prova l'applicazione online qui] (https://tongue-tech-news-zqgr.netlify.app/)**
 
 ---
 
